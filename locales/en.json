@@ -1,0 +1,13 @@
+{
+  "name": "Token Speed",
+  "description": "Exact tok/s of the last completed reply inside the session info card, with output tokens, decode time, and time to first token.",
+  "sessionCards": {
+    "speed": "Generation Speed"
+  },
+  "settings": {
+    "idleSummary": {
+      "title": "Keep last speed in the header when idle",
+      "description": "When idle, keep showing the previous turn's exact tok/s in the session card header summary with a neutral status dot."
+    }
+  }
+}

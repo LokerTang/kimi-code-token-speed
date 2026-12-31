@@ -1,0 +1,30 @@
+{
+  "id": "kimi-code-token-speed",
+  "name": "Token 速度",
+  "version": "0.2.0",
+  "apiVersion": 1,
+  "description": "在会话右侧信息卡片中显示上一轮回答的精确生成速度（tok/s）与用量、解码耗时、首字延迟。",
+  "author": "LokerTang",
+  "homepage": "https://github.com/LokerTang/kimi-code-token-speed",
+  "license": "MIT",
+  "keywords": ["kimi-code", "kimi-code-plugin", "kimi-code-plugin-ui", "tokens", "tok/s", "speed"],
+  "icon": "./icon.svg",
+  "main": "./dist/index.js",
+  "activationEvents": ["onStartup"],
+  "locales": "./locales",
+  "permissions": {
+    "scopes": ["session:read"]
+  },
+  "sessionCards": [
+    { "id": "speed", "title": "生成速度", "order": 10, "collapsed": false }
+  ],
+  "settings": [
+    {
+      "key": "idleSummary",
+      "title": "空闲时保留上一轮速度",
+      "description": "没有生成时，卡片标题栏摘要继续显示上一轮的精确 tok/s（灰色状态点）；关闭后显示「空闲」。",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "kimi-code-token-speed",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Kimi Code Desktop plugin showing exact tok/s of the last completed reply in the session card.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LokerTang/kimi-code-token-speed.git"
+  },
+  "license": "MIT",
+  "author": "LokerTang"
+}

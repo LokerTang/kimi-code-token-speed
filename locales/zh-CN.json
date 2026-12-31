@@ -1,0 +1,13 @@
+{
+  "name": "Token 速度",
+  "description": "在会话右侧信息卡片中显示上一轮回答的精确生成速度（tok/s）与用量、解码耗时、首字延迟。",
+  "sessionCards": {
+    "speed": "生成速度"
+  },
+  "settings": {
+    "idleSummary": {
+      "title": "空闲时保留上一轮速度",
+      "description": "没有生成时，卡片标题栏摘要继续显示上一轮的精确 tok/s（灰色状态点）；关闭后显示「空闲」。"
+    }
+  }
+}
